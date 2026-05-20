@@ -1,0 +1,30 @@
+﻿===========================================================
+CORE PAYLOADS
+===========================================================
+?
+??
+?anything
+?anything=1
+?id=1
+?foo=bar
+?debug=true
+?admin=true
+?access=1
+?authorized=true
+?auth=1
+?bypass=1
+?cache=false
+?nocache=1
+?redirect=/
+?next=/
+?url=/
+?path=/
+?continue=/
+?return=/
+
+===========================================================
+CUSTOM APPEND SECTION - HIMANSHU
+===========================================================
+# Add your own payloads below
+# Keep same format
+# One payload per line

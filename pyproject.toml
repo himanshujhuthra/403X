@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "403X"
+version = "1.0.0"
+description = "SMART 403/401 ACCESS CONTROL BYPASS SCANNER"
+authors = [
+    {name = "HIMANSHU"}
+]
+license = {text = "MIT License"}
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "httpx>=0.27.0",
+    "rich>=13.7.0",
+    "pyyaml>=6.0"
+]
+
+[project.scripts]
+403x = "main:cli"
+
+[tool.setuptools]
+py-modules = ["main", "config"]
+packages = ["core", "modules"]
+
+[tool.setuptools.package-data]
+"*" = ["payloads/*.txt"]

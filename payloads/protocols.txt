@@ -1,0 +1,30 @@
+﻿===========================================================
+CORE PAYLOADS
+===========================================================
+http
+https
+X-Forwarded-Proto: http
+X-Forwarded-Proto: https
+X-Forwarded-Scheme: http
+X-Forwarded-Scheme: https
+X-Scheme: http
+X-Scheme: https
+Front-End-Https: on
+X-Forwarded-Ssl: on
+X-Url-Scheme: https
+X-Forwarded-Protocol: https
+X-Forwarded-Protocol: http
+X-Forwarded-HTTPS: on
+X-Forwarded-HTTPS: off
+HTTP/1.0 | category=protocol | family=http-version | tags=http-version,upgrade | severity=LOW | modules=http_version | priority=60
+HTTP/1.1 | category=protocol | family=http-version | tags=http-version,upgrade | severity=LOW | modules=http_version | priority=65
+HTTP/2 | category=protocol | family=http-version | tags=http-version,upgrade | severity=MEDIUM | modules=http_version | priority=75
+HTTP/2.0 | category=protocol | family=http-version | tags=http-version,upgrade | severity=MEDIUM | modules=http_version | priority=70
+HTTP/3 | category=protocol | family=http-version | tags=http-version,upgrade | severity=LOW | modules=http_version | priority=55
+
+===========================================================
+CUSTOM APPEND SECTION - HIMANSHU
+===========================================================
+# Add your own payloads below
+# Keep same format
+# One payload per line

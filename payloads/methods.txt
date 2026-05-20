@@ -1,0 +1,30 @@
+﻿===========================================================
+CORE PAYLOADS
+===========================================================
+GET
+POST
+HEAD
+OPTIONS
+PUT
+PATCH
+DELETE
+TRACE
+CONNECT
+LOCK
+UNLOCK
+PROPFIND
+PROPPATCH
+MKCOL
+COPY
+MOVE
+PURGE
+SEARCH
+REPORT
+DEBUG
+
+===========================================================
+CUSTOM APPEND SECTION - HIMANSHU
+===========================================================
+# Add your own payloads below
+# Keep same format
+# One payload per line

@@ -1,0 +1,29 @@
+﻿===========================================================
+CORE PAYLOADS
+===========================================================
+localhost
+127.0.0.1
+0.0.0.0
+admin.localhost
+internal
+intranet
+backend
+origin
+localhost.localdomain
+X-Forwarded-Host: localhost
+X-Forwarded-Host: 127.0.0.1
+X-Forwarded-Host: internal
+X-Forwarded-Host: backend
+X-Host: localhost
+X-Host: 127.0.0.1
+X-Original-Host: localhost
+X-Forwarded-Server: localhost
+Base-Url: localhost
+Proxy-Host: localhost
+
+===========================================================
+CUSTOM APPEND SECTION - HIMANSHU
+===========================================================
+# Add your own payloads below
+# Keep same format
+# One payload per line

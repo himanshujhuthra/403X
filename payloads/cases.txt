@@ -1,0 +1,28 @@
+﻿===========================================================
+CORE PAYLOADS
+===========================================================
+/{path}
+/{path}
+/{path}/
+/{path}/
+/ADMIN
+/Admin
+/admin
+/aDmIn
+/AdMiN
+/PRIVATE
+/Private
+/private
+/Dashboard
+/DASHBOARD
+/dashboard
+/Console
+/CONSOLE
+/console
+
+===========================================================
+CUSTOM APPEND SECTION - HIMANSHU
+===========================================================
+# Add your own payloads below
+# Keep same format
+# One payload per line

